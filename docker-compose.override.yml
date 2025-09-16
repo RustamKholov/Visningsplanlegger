@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  api:
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - Serilog__MinimumLevel__Default=Debug
+    volumes:
+      - ./src:/src:ro  \
+      - ./data:/app/data
+      - ./logs:/app/logs
+    ports:
+      - "5000:8080"
+      - "5001:8081"
+    
+  # postgres:
+  #   ports:
+  #     - "5432:5432"
+  #   environment:
+  #     POSTGRES_DB: viewingplanner_dev
+  #     POSTGRES_USER: dev_user
+  #     POSTGRES_PASSWORD: dev_password

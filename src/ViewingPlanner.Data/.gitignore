@@ -1,0 +1,19 @@
+# ViewingPlanner.Data specific ignores
+
+# Database files that might be generated during development/testing
+*.db
+*.db-shm
+*.db-wal
+test*.sqlite
+test*.db
+
+# EF Core generated files (if any)
+# Note: Migrations should be kept in source control
+# Migrations/ - DO NOT IGNORE THIS
+
+# Database backup files
+*.bak
+*.sql
+
+# Connection string override files
+appsettings.Development.local.json

@@ -1,0 +1,51 @@
+version: '3.8'
+
+services:
+  api:
+    build: 
+      context: .
+      dockerfile: Dockerfile
+    container_name: viewingplanner-api
+    ports:
+      - "8080:8080"
+      - "8081:8081"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:8080;https://+:8081
+      - ASPNETCORE_HTTP_PORTS=8080
+      - ASPNETCORE_HTTPS_PORTS=8081
+      - ConnectionStrings__DefaultConnection=Data Source=/app/data/viewingplanner.db
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    networks:
+      - viewingplanner-network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+
+  # postgres:
+  #   image: postgres:15-alpine
+  #   container_name: viewingplanner-db
+  #   environment:
+  #     POSTGRES_DB: viewingplanner
+  #     POSTGRES_USER: viewingplanner
+  #     POSTGRES_PASSWORD: dev_password_change_in_production
+  #   volumes:
+  #     - postgres_data:/var/lib/postgresql/data
+  #   ports:
+  #     - "5432:5432"
+  #   networks:
+  #     - viewingplanner-network
+
+networks:
+  viewingplanner-network:
+    driver: bridge
+
+volumes:
+  postgres_data:
+    driver: local

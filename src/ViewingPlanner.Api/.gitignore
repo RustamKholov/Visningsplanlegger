@@ -1,0 +1,18 @@
+# ViewingPlanner.Api specific ignores
+
+# Database files generated during development
+*.db
+*.db-shm
+*.db-wal
+
+# Logs directory and files
+logs/
+*.log
+
+# HTTP test files (optional - you might want to keep these)
+# *.http
+
+# Environment-specific configuration files
+appsettings.Development.local.json
+appsettings.Production.json
+appsettings.Staging.json

@@ -1,0 +1,25 @@
+# ViewingPlanner.Admin specific ignores
+
+# Generated web assets (uncomment if using build tools)
+# wwwroot/js/site.min.js
+# wwwroot/css/site.min.css
+# wwwroot/lib/*/
+
+# npm/yarn artifacts (if frontend tooling is added)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Bundled/minified files
+wwwroot/**/*.min.js
+wwwroot/**/*.min.css
+wwwroot/dist/
+
+# Environment-specific configuration files
+appsettings.Development.local.json
+appsettings.Production.json
+appsettings.Staging.json
+
+# User uploaded files directory (if implemented)
+wwwroot/uploads/
+wwwroot/files/

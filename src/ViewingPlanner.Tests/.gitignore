@@ -1,0 +1,26 @@
+# ViewingPlanner.Tests specific ignores
+
+# Test results
+TestResults/
+test-results/
+*.trx
+*.coverage
+*.coveragexml
+
+# Code coverage
+coverage/
+coverage.json
+coverage.xml
+coverage.info
+*.lcov
+
+# xUnit test databases
+*.db
+test*.db
+
+# Benchmark results
+BenchmarkDotNet.Artifacts/
+
+# Test logs
+test-logs/
+*.testlog

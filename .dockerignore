@@ -1,0 +1,47 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.dll
+*.exe
+*.pdb
+*.log
+*.tmp
+
+# Visual Studio
+.vs/
+.vscode/
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+logs/
+*.log
+
+# Docker
+.dockerignore
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Node.js (if any frontend tooling is added later)
+node_modules/
+npm-debug.log*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# JetBrains IDEs
+.idea/
+
+# Package files
+*.nupkg
+*.snupkg
